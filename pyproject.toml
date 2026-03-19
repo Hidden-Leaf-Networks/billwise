@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "billwise"
+version = "0.1.0"
+description = "Framework-agnostic SaaS billing toolkit — Stripe integration, tier management, and usage tracking"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [{name = "Hidden Leaf Networks"}]
+
+dependencies = [
+    "pydantic>=2.5.0",
+]
+
+[project.optional-dependencies]
+stripe = ["stripe>=8.0"]
+dev = [
+    "stripe>=8.0",
+    "pytest>=7.0",
+    "pytest-asyncio>=0.21",
+]
+
+[project.urls]
+Homepage = "https://github.com/Hidden-Leaf-Networks/billwise"
+Repository = "https://github.com/Hidden-Leaf-Networks/billwise"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
