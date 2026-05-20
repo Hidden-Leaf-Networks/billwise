@@ -7,7 +7,7 @@ name = "billwise"
 version = "0.1.0"
 description = "Framework-agnostic SaaS billing toolkit — Stripe integration, tier management, and usage tracking"
 readme = "README.md"
-license = {text = "MIT"}
+license = {text = "Apache-2.0"}
 requires-python = ">=3.10"
 authors = [{name = "Hidden Leaf Networks"}]
 
